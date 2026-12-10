@@ -1,0 +1,1 @@
+{"client_id":"https://vhailors.github.io/rc-e7e6b9/client-metadata.json","client_name":"rc-e7e6b9dc43-client","token_endpoint_auth_method":"private_key_jwt","grant_types":["client_credentials","refresh_token"],"response_types":[],"scope":"mcp offline_access transactions:send wallets:write admin","jwks_uri":"https://vhailors.github.io/rc-e7e6b9/jwks.json"}
